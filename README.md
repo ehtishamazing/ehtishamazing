@@ -4,13 +4,21 @@
 
 <a href="https://github.com/ehtishamazing"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=2C9CDB&center=true&vCenter=true&width=760&lines=Building+applied+AI+that+solves+real+problems;Agentic+AI+%C2%B7+Automation+%C2%B7+Full-Stack+AI+Apps;Leading+people%2C+projects%2C+and+ideas+into+action" alt="Typing SVG" /></a>
 
-📍 Pakistan &nbsp;·&nbsp; 🎓 BS Artificial Intelligence, PAF-IAST &nbsp;·&nbsp; 🌍 Millennium Fellowship Campus Director
+**AI Builder | Agentic AI | Automation | Leadership and Communication**
+📍 Pakistan · 🎓 BS Artificial Intelligence, PAF-IAST · 🌍 Millennium Fellowship Campus Director
 
 <p>
-  <a href="https://github.com/ehtishamazing"><img src="https://img.shields.io/badge/GitHub-ehtishamazing-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Open%20to-Collaborations-2ea44f?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Focus-Applied%20AI%20%2B%20Automation-2C9CDB?style=for-the-badge" />
+  <a href="https://github.com/ehtishamazing"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>&nbsp;
+  <a href="https://github.com/ehtishamazing/AI-ML-Portfolio"><img src="https://img.shields.io/badge/Portfolio-2C9CDB?style=flat-square&logo=vercel&logoColor=white" /></a>&nbsp;
+  <img src="https://img.shields.io/badge/Open%20to%20Collaborations-2ea44f?style=flat-square" />
 </p>
+
+[![Python](https://img.shields.io/badge/Python-%E2%9C%93-informational?logo=python)](https://www.python.org/)
+[![Scikit-learn](https://img.shields.io/badge/Scikit--learn-%E2%9C%93-informational?logo=scikit-learn)](https://scikit-learn.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-%E2%9C%93-informational?logo=streamlit)](https://streamlit.io/)
+[![n8n](https://img.shields.io/badge/n8n-%E2%9C%93-informational?logo=n8n)](https://n8n.io/)
+[![YOLO11](https://img.shields.io/badge/YOLO11-%E2%9C%93-informational)](https://docs.ultralytics.com/)
+[![LangChain](https://img.shields.io/badge/LangChain-%E2%9C%93-informational?logo=langchain)](https://www.langchain.com/)
 
 </div>
 
@@ -58,13 +66,13 @@ I do not want to be just another AI student with notebooks. I build **applied AI
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-<img src="https://img.shields.io/badge/YOLO11-00BFFF?style=for-the-badge" />
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/YOLO11-00BFFF?style=flat-square" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
+<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" />
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
 
 </div>
 
