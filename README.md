@@ -8,9 +8,10 @@
 📍 Pakistan · 🎓 BS Artificial Intelligence, PAF-IAST · 🌍 Millennium Fellowship Campus Director
 
 <p>
-  <a href="https://github.com/ehtishamazing"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>&nbsp;
-  <a href="https://github.com/ehtishamazing/AI-ML-Portfolio"><img src="https://img.shields.io/badge/Portfolio-2C9CDB?style=flat-square&logo=vercel&logoColor=white" /></a>&nbsp;
-  <img src="https://img.shields.io/badge/Open%20to%20Collaborations-2ea44f?style=flat-square" />
+  <a href="https://www.linkedin.com/in/ehtisham-ul-haq-83240a373/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>&nbsp;
+  <a href="mailto:ehtishams715@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>&nbsp;
+  <a href="https://ai-ml-portfolio-xi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2C9CDB?style=flat-square&logo=vercel&logoColor=white" /></a>&nbsp;
+  <a href="https://www.instagram.com/ehtishamazing"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
 </p>
 
 [![Python](https://img.shields.io/badge/Python-%E2%9C%93-informational?logo=python)](https://www.python.org/)
