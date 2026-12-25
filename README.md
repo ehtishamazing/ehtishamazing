@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Ehtisham%20Ul%20Haq&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Builder%20%C2%B7%20Automation%20Engineer%20%C2%B7%20Leader%20%26%20Communicator&descAlignY=58&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Ehtisham%20Ul%20Haq&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Builder%20%7C%20Automation%20Engineer%20%7C%20Leader%20and%20Communicator&descAlignY=58&descSize=17" width="100%" />
 
 <a href="https://github.com/ehtishamazing"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=2C9CDB&center=true&vCenter=true&width=760&lines=Building+applied+AI+that+solves+real+problems;Agentic+AI+%C2%B7+Automation+%C2%B7+Full-Stack+AI+Apps;Leading+people%2C+projects%2C+and+ideas+into+action" alt="Typing SVG" /></a>
 
@@ -109,6 +109,6 @@ I do not want to be just another AI student with notebooks. I build **applied AI
 
 ### Think. Learn. Build. Execute.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%" />
 
 </div>
